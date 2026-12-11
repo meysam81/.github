@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.1.0](https://github.com/meysam81/.github/compare/v1.0.0...v1.1.0) (2026-12-11)
+
+
+### Features
+
+* **renovate:** pin image digests in Dockerfiles, compose files and workflows, and manage pre-commit hooks ([#9](https://github.com/meysam81/.github/issues/9)) ([6da48a1](https://github.com/meysam81/.github/commit/6da48a18e0b0f06a91856208b6f3a74af840b8ed))
+
+
+### Chores
+
+* add a default FUNDING.yml for every repo without its own ([#12](https://github.com/meysam81/.github/issues/12)) ([780b44f](https://github.com/meysam81/.github/commit/780b44f0517f2380b24f90825209e9df624da168))
+
 ## 1.0.0 (2026-11-05)
 
 
