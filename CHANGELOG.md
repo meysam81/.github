@@ -1,5 +1,20 @@
 # Changelog
 
+## [1.1.0](https://github.com/meysam81/.github/compare/v1.0.0...v1.1.0) (2026-12-24)
+
+
+### Features
+
+* **renovate:** pin image digests in Dockerfiles, compose files and workflows, and manage pre-commit hooks ([#9](https://github.com/meysam81/.github/issues/9)) ([6da48a1](https://github.com/meysam81/.github/commit/6da48a18e0b0f06a91856208b6f3a74af840b8ed))
+
+
+### Chores
+
+* add a default FUNDING.yml for every repo without its own ([#12](https://github.com/meysam81/.github/issues/12)) ([780b44f](https://github.com/meysam81/.github/commit/780b44f0517f2380b24f90825209e9df624da168))
+* **deps:** update cachix/install-nix-action action to v32 ([#17](https://github.com/meysam81/.github/issues/17)) ([435d80b](https://github.com/meysam81/.github/commit/435d80b8b66a47b99e1e2ce05b6e6446057b14c8))
+* **deps:** update dependency python to 3.15 ([#16](https://github.com/meysam81/.github/issues/16)) ([e1e7083](https://github.com/meysam81/.github/commit/e1e70835d67716c8f14956526b153186e26293e3))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#14](https://github.com/meysam81/.github/issues/14)) ([006f8f4](https://github.com/meysam81/.github/commit/006f8f488fd121a7cecec0abc47fc369ef3de353))
+
 ## 1.0.0 (2026-11-05)
 
 
