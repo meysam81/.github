@@ -100,7 +100,14 @@
       "pinDigests": true
     },
     {
-      "description": "Digest updates wait 3 days, not 14 (rebuilt images carry security fixes), and do not wait forever where the registry gives no timestamp (ghcr.io, gcr.io, quay.io)",
+      "description": "Only Docker Hub gives a release timestamp. An image or chart from any other registry (ghcr.io, quay.io, registry.k8s.io, gcr.io, public.ecr.aws) cannot be aged, and would wait forever: propose it without the wait. Docker Hub updates still wait",
+      "matchDatasources": [
+        "docker"
+      ],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
+    },
+    {
+      "description": "Digest updates wait 3 days, not 14 (rebuilt images carry security fixes)",
       "matchDatasources": [
         "docker"
       ],
@@ -108,8 +115,7 @@
         "digest",
         "pinDigest"
       ],
-      "minimumReleaseAge": "3 days",
-      "minimumReleaseAgeBehaviour": "timestamp-optional"
+      "minimumReleaseAge": "3 days"
     },
     {
       "description": "pre-commit hooks move together, in one PR per repo. Renovate keeps a frozen rev (commit SHA with a '# frozen: <tag>' comment) frozen; it cannot freeze a tag itself",
