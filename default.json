@@ -19,7 +19,6 @@
     ":enablePreCommit",
     ":enableVulnerabilityAlerts",
     ":ignoreModulesAndTests",
-    ":maintainLockFilesWeekly",
     ":prConcurrentLimitNone",
     ":rebaseStalePrs",
     ":semanticPrefixFixDepsChoreOthers",
@@ -69,7 +68,7 @@
       "rangeStrategy": "bump"
     },
     {
-      "description": "Digest pins and lock-file refreshes carry security fixes (rebuilt images, patched transitive deps): when the hourly limit queues PRs, create these first",
+      "description": "Digest pins carry security fixes (rebuilt images), and so do lock-file refreshes (patched transitive deps) in a repo that turns them on: when the hourly limit queues PRs, create these first",
       "matchUpdateTypes": [
         "pin",
         "pinDigest",
